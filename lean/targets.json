@@ -24,6 +24,30 @@
           "value": "本猜想询问有向四环能否维持以非零速度传播的周期行波。解答将明确局部谱计算提示的行波不存在性是否也适用于远离齐次平衡的剖面。"
         }
       },
+      "review": {
+        "boundary_cases": "The admissible interval for bias excludes minus one and the question on page fifteen addresses zero separately. Nonzero speeds, positive periods and positive diffusion are required. Vanishing species proportions are permitted.",
+        "correspondence": {
+          "conclusion": "There is no candidate profile satisfying the reduced travelling wave equation at every real position and each of the four species.",
+          "correspondence": "The profile coordinate uses position plus signed speed times time. Substitution into the spatial equation and elimination of the auxiliary velocities gives the Lean derivative identity with the same cyclic reaction.",
+          "definitions": "Equation one and the closed simplex on page two specify the replicator setting. Pages four and five give the biased directed cyclic payoffs. Equations six and seven give the spatial and travelling profile equations.",
+          "hypotheses": "The bias is any real number greater than minus one other than zero, and the common diffusion is strictly positive. A candidate uses real nonzero signed speed and positive period, with a twice continuously differentiable, nonconstant periodic profile in the closed simplex.",
+          "reviewer": "site-review-dPK70KG0ZvgzzLUmgXiN0kx9I0fqWb_xYzAmjPaL7bA",
+          "scope": "The fixed cycle length is four. The neighbouring numbered conjectures treat Hopf bifurcation for other cycle lengths and convergence to stationary waves for specified data. The separate zero-bias question follows the first numbered conjecture.",
+          "source_statement": "The unnumbered conjecture on page fourteen, immediately after equations sixteen through eighteen, asserts nonexistence of travelling waves in the biased four-cycle."
+        },
+        "dependencies": "The formalization uses real derivatives, continuous differentiability, periodicity, cyclic indices and finite sums from Mathlib. The source equivalence uses the classical chain rule and the definition of auxiliary velocity.",
+        "domains": "Positions, speeds, periods, biases and diffusion coefficients are real. The finite species indices are cyclic modulo four, and the profile takes values in the closed unit simplex in four coordinates.",
+        "evidence": {
+          "audit_sha256": "05554859fbc37bd58c26e98439b091b5cfb255c022928c0d062a4f7afdeb9657",
+          "owner_pull_request": 1,
+          "proposal_sha256": "c25614d54db45979a36da7d6816a95dc28918d54324e08f0d300dcaca0f3f654"
+        },
+        "nonvacuity": "The parameter domain contains biases of both signs. At any admitted pair the constant uniform profile satisfies the equation and the population constraints, so the requirement of an unequal component at two positions is essential.",
+        "preparer": "site-publication-b2b9601e55d18989c97cb91922f983beba711b93",
+        "reviewer": "site-review-dPK70KG0ZvgzzLUmgXiN0kx9I0fqWb_xYzAmjPaL7bA",
+        "source_sha256": "08b3c05cbc2b3b88a348186301dd092aaa705d5fb77d2aa1ef6cb7d3ebc636fd",
+        "target_digest": "0220487df42572de45f219a67af71a71bce2f15777dbf80c13a56a603b939dc3"
+      },
       "source": {
         "authors": [
           "Matthew Visomirski",
@@ -35,7 +59,7 @@
         "revision": "b2b9601e55d18989c97cb91922f983beba711b93",
         "sha256": "08b3c05cbc2b3b88a348186301dd092aaa705d5fb77d2aa1ef6cb7d3ebc636fd"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "0220487df42572de45f219a67af71a71bce2f15777dbf80c13a56a603b939dc3"
     }
   }
