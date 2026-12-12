@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Both negative and positive admissible biases are covered. Bias equal to minus one, zero bias and nonpositive diffusion lie outside this conjecture.",
+      "clause": "nonexistence",
+      "conclusion": "The target asserts that a nonconstant periodic travelling profile of nonzero signed speed never exists for any admissible parameter pair.",
+      "definitions": "The four species of the directed cycle are indexed by the four elements of Fin four. Common diffusion means the same scalar in all four equations.",
+      "dependencies": "The outer proposition uses only real binders, implication and existential negation. No local spectral condition or initial value occurs among its hypotheses.",
+      "hypotheses": "Section Two supplies the strict lower bound on bias. Section Three assumes positive diffusion and discusses zero bias separately on page fifteen.",
+      "nonvacuity": "For example, bias minus one half and diffusion one hundredth give an admissible parameter pair. The quantification covers that pair and a continuous range of others.",
+      "quantifiers": "The outer binders range over every real bias and every real diffusion coefficient. The negated existential comes after the three parameter hypotheses.",
+      "scope_and_credit": "Page fourteen immediately after equations sixteen through eighteen is the original unnumbered formulation by Matthew Visomirski and Christopher Griffin.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Both signs of speed are included. A zero speed represents the stationary setting of Section Four. A positive period may be any period of the profile.",
+      "clause": "candidate-profile",
+      "conclusion": "The witness would give a nonconstant closed orbit of the travelling profile system once the differential equation is imposed. The target denies such a witness.",
+      "definitions": "Componentwise continuous differentiability of order two is classical regularity for a finite vector. One unequal component value at two points is vector nonconstancy.",
+      "dependencies": "A derivative of a differentiable periodic component is periodic with the same period, so adjoining the derivatives produces the periodic first order profile of equation seven.",
+      "hypotheses": "The witness has nonzero speed, a positive period, componentwise regularity and periodicity, and a pointwise simplex constraint. The last existential requires actual spatial variation.",
+      "nonvacuity": "The uniform profile meets the regularity, periodicity and simplex conditions. The inequality at two positions distinguishes genuine waves from this equilibrium.",
+      "quantifiers": "A hypothetical witness has one real speed and one positive real period shared by all four real component functions. The periodic identity holds at every real position.",
+      "scope_and_credit": "Section Three identifies periodic orbits of the travelling system with travelling waves. The four-cycle conjecture concerns that class without any prescribed initial condition.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Components can vanish at some positions or on an entire face. The original unit simplex definition allows those boundary points.",
+      "clause": "simplex",
+      "conclusion": "The Lean conjunction expresses exactly that every value of the profile lies in the closed simplex of population proportions on which the paper models the dynamics.",
+      "definitions": "The unit simplex on page two is embedded in four real coordinates for this model. The four components sum to one and each is nonnegative.",
+      "dependencies": "Finset sum over the entire finite index type implements the four-term total, and pointwise componentwise order implements the defining inequalities.",
+      "hypotheses": "The profile has unit total proportion pointwise. Every coordinate is bounded above by one as a consequence of nonnegativity and the total.",
+      "nonvacuity": "The vector with four equal proportions belongs to the simplex, and each vertex belongs as well. The simplex clauses themselves impose no spatial variation.",
+      "quantifiers": "The universal position binder covers every real point. Within each position the nonnegativity condition covers every species and the sum is over all four species.",
+      "scope_and_credit": "The closed population simplex is defined in the introduction after equation one. Section Two explicitly discusses equilibria on its faces and vertices.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Modulo four wraps the predecessor of zero to three and the successor of three to zero. At a zero component the multiplicative reaction vanishes there.",
+      "clause": "cyclic-reaction",
+      "conclusion": "The local payoff and weighted finite sum reproduce the matrix-vector payoff and quadratic mean payoff. Their product with the population proportion is the component reaction.",
+      "definitions": "Modulo four, adding three gives the preceding index and adding one gives the following index. The biased matrix gives them weights one plus the bias and minus one respectively.",
+      "dependencies": "The payoff calculation uses addition in the four-element index type. The only common weights are the local profile components, with no change in index or position.",
+      "hypotheses": "The four-species payoff has zero entries at the same and opposite index. The reaction multiplies payoff minus average payoff by the current component.",
+      "nonvacuity": "The cyclic neighbors are distinct for four species, and the average is defined at every simplex point including a vertex. Both allowed bias signs preserve the positive predecessor coefficient.",
+      "quantifiers": "The payoff is evaluated for each species and position. The mean payoff sum ranges over all four species at the same position.",
+      "scope_and_credit": "The reaction is the replicator term from equations one and six, using the directed cyclic bias matrix defined on pages four and five.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The sign convention comes from the plus sign in the moving coordinate. A negative signed speed selects the other propagation direction and zero speed is outside this witness definition.",
+      "clause": "profile-equation",
+      "conclusion": "Substitution and rearrangement give diffusion times the second profile derivative equal to speed times the first profile derivative minus the reaction, as in equation seven after replacing the auxiliary velocity.",
+      "definitions": "With the moving coordinate equal to position plus signed speed times time, the time derivative is speed times the first profile derivative and the spatial second derivative is the second profile derivative.",
+      "dependencies": "The chain rule gives the travelling reduction, and the first order form is recovered by taking each auxiliary velocity equal to the first derivative of its profile component.",
+      "hypotheses": "Twice continuous differentiability supplies the ordinary derivatives in Lean. The diffusion coefficient is the positive scalar that multiplies the second spatial derivative in equation six.",
+      "nonvacuity": "At the uniform equilibrium the reaction and both derivatives vanish, so the equation is compatible with the other analytic conditions on a profile. Nonconstancy excludes that profile as a witness.",
+      "quantifiers": "The profile equation is imposed for all four species and every real moving coordinate, with the speed and diffusion shared across those components.",
+      "scope_and_credit": "Page ten in Section Three supplies the spatial and profile equations. The independent existence question about nonzero-speed periodic profiles is posed on page fourteen.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "c25614d54db45979a36da7d6816a95dc28918d54324e08f0d300dcaca0f3f654",
+  "repository": "lean4human/L4H-20261212-011202-78DC-BiasedFourCycleHasNoTravellingWaves",
+  "reviewer_operation": "site-review-dPK70KG0ZvgzzLUmgXiN0kx9I0fqWb_xYzAmjPaL7bA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I checked the first preprint version from the simplex and replicator definitions through the biased matrix, the spatial equation and the travelling reduction. The exact paragraph after equations sixteen through eighteen gives this four-cycle conjecture its own source location. The clauses account for the full parameter quantification, signed speed, positive period, component regularity, pointwise closed simplex, nonconstancy, modular payoffs and the global profile equation. The linearization and numerical examples are motivation. The nearby numbered conjectures and the separate zero-bias question have distinct quantifiers and hypotheses.",
+  "source_digest": "08b3c05cbc2b3b88a348186301dd092aaa705d5fb77d2aa1ef6cb7d3ebc636fd",
+  "target_id": "proposition"
+}
